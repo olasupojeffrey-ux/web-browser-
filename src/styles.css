@@ -78,3 +78,7 @@ button:active{transform:scale(.98)}
  .side-rail{display:none}
  .side-rail.mobile-open{display:flex;position:absolute;z-index:7;top:0;bottom:0;left:0;width:235px;box-shadow:var(--shadow)}
 }
+
+
+/* Backup and session controls */
+.setting-tools{display:flex;gap:8px;align-items:center;flex-shrink:0}.import-control{display:inline-flex;align-items:center;justify-content:center;position:relative;cursor:pointer}.import-control input{position:absolute;inset:0;width:100%;height:100%;opacity:0;cursor:pointer}.session-count{padding:8px 11px;border:1px solid var(--line);border-radius:9px;color:var(--accent);font-size:10px;white-space:nowrap}.setting-tools .setting-action{min-width:100px}@media(max-width:620px){.setting-tools{width:100%;flex-direction:column}.setting-tools>*{width:100%;min-height:35px}.session-count{width:100%;text-align:center}}
