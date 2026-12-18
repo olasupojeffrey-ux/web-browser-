@@ -11,7 +11,11 @@ Orbit is a polished, responsive browsing workspace that runs as a website. It is
 - Bookmarks saved locally, with individual removal.
 - Local browsing history for URL navigations initiated through Orbit, with individual removal and clear-all.
 - Private tabs that do not add Orbit-initiated navigations to local history.
-- Dark and light themes.
+- Dark and light themes, with preferences saved locally.
+- Session recovery: regular tabs and their back/forward stacks are restored after reopening Orbit; private tabs are excluded.
+- Bookmark backup: export bookmarks as JSON and import a previous Orbit JSON backup.
+- Restore the default homepage shortcut collection from Settings.
+- Configurable Google, Bing, or DuckDuckGo search.
 - Keyboard shortcuts: Ctrl/⌘ + L (focus address bar), Ctrl/⌘ + T (new tab), Ctrl/⌘ + W (close tab), Ctrl/⌘ + D (bookmark), Ctrl/⌘ + R (reload), Alt + ← / → (back/forward).
 - Responsive desktop and mobile layouts.
 - No external service credentials or paid APIs.
@@ -51,7 +55,7 @@ Orbit is a website-based browsing interface, not a standalone browser engine lik
 - Browser security prevents Orbit from reading arbitrary cross-origin page contents, intercepting every link click, or controlling the host browser's native back/forward history.
 - Orbit's history tracks navigations started through its own address bar and shortcuts; it cannot reliably record navigation that happens inside an embedded third-party page.
 - Private tabs prevent Orbit from saving their own navigations to Orbit's local history. They are not equivalent to a full browser's private mode, and do not provide network anonymity or erase data stored by websites or the host browser.
-- Bookmarks, theme preferences, shortcuts, and supported history are stored in this browser's local storage. Clearing site data for Orbit will remove them.
+- Bookmarks, theme preferences, shortcuts, supported history, and the non-private tab session are stored in this browser's local storage. Export bookmarks before clearing browser site data if you want a portable backup. Clearing site data for Orbit will remove them.
 
 ## Project structure
 
