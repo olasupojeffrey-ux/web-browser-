@@ -58,3 +58,23 @@ button:active{transform:scale(.98)}
  .quick-icon{width:33px;height:33px}
  .library-heading h1{font-size:29px}
 }
+
+
+/* Settings panel */
+.settings-list{overflow:hidden;border:1px solid var(--line);border-radius:15px;background:var(--panel);box-shadow:0 15px 45px #0000000c}
+.setting-row{min-height:82px;display:flex;align-items:center;justify-content:space-between;gap:18px;padding:17px 19px;border-bottom:1px solid var(--line)}
+.setting-row:last-child{border-bottom:0}
+.setting-row strong{font-size:12px}
+.setting-row p{max-width:520px;margin:5px 0 0;color:var(--soft);font-size:10px;line-height:1.6}
+.setting-row select,.setting-action,.setting-danger{min-height:35px;padding:0 11px;border:1px solid var(--line2);border-radius:9px;background:var(--panel2);color:var(--text);font-size:10px;flex-shrink:0}
+.setting-row select{min-width:145px}
+.setting-danger{color:#df8990}
+.setting-action:hover,.setting-danger:hover{border-color:var(--accent)}
+.privacy-setting>svg{color:var(--accent);flex-shrink:0}
+@media(max-width:620px){
+ .settings-page{padding:24px 13px}
+ .setting-row{align-items:flex-start;flex-direction:column;gap:11px;padding:14px}
+ .setting-row select,.setting-action,.setting-danger{width:100%}
+ .side-rail{display:none}
+ .side-rail.mobile-open{display:flex;position:absolute;z-index:7;top:0;bottom:0;left:0;width:235px;box-shadow:var(--shadow)}
+}
