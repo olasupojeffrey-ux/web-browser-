@@ -1,0 +1,13 @@
+{
+  "id": "/",
+  "name": "Orbit Browser",
+  "short_name": "Orbit",
+  "description": "A clean browsing workspace for the web.",
+  "start_url": "/",
+  "scope": "/",
+  "display": "standalone",
+  "orientation": "any",
+  "background_color": "#10131b",
+  "theme_color": "#10131b",
+  "icons": [{"src": "/orbit-icon.svg", "sizes": "any", "type": "image/svg+xml", "purpose": "any maskable"}]
+}
