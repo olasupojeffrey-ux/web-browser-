@@ -15,6 +15,7 @@ Orbit is a polished, responsive browsing workspace that runs as a website. It is
 - Session recovery: regular tabs and their back/forward stacks are restored after reopening Orbit; private tabs are excluded.
 - Bookmark backup: export bookmarks as JSON and import a previous Orbit JSON backup.
 - Restore the default homepage shortcut collection from Settings.
+- Installable progressive web app (PWA) with a home-screen app experience and cached app-shell fallback when offline.
 - Configurable Google, Bing, or DuckDuckGo search.
 - Keyboard shortcuts: Ctrl/⌘ + L (focus address bar), Ctrl/⌘ + T (new tab), Ctrl/⌘ + W (close tab), Ctrl/⌘ + D (bookmark), Ctrl/⌘ + R (reload), Alt + ← / → (back/forward).
 - Responsive desktop and mobile layouts.
